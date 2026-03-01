@@ -1,0 +1,11 @@
+names:
+- Anoplophora_chinensis
+- Erthesina_fullo
+- Erthesina_fullo_nymph
+- Erthesina_fullo_nymph-2
+- Tessaratoma_papillosa
+nc: 5
+path: E:\Dai_Ma\yolov8_main_haic_CBMA\dataset\Lizhi_Longyan_pest
+test: E:\Dai_Ma\yolov8_main_haic_CBMA\dataset\Lizhi_Longyan_pest\test\images
+train: E:\Dai_Ma\yolov8_main_haic_CBMA\dataset\Lizhi_Longyan_pest\train\images
+val: E:\Dai_Ma\yolov8_main_haic_CBMA\dataset\Lizhi_Longyan_pest\val\images
